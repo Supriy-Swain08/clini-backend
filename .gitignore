@@ -1,0 +1,12 @@
+# Frontend ignores
+clini/node_modules/
+clini/android/app/build/
+clini/ios/build/
+clini/.env
+
+# Backend ignores
+clini_backend/node_modules/
+clini_backend/.env
+
+# General ignore
+*.log
